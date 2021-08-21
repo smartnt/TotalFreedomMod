@@ -190,7 +190,7 @@
         <dependency>
             <groupId>net.dv8tion</groupId>
             <artifactId>JDA</artifactId>
-            <version>4.2.1_255</version>
+            <version>4.3.0_310</version>
             <scope>provided</scope>
         </dependency>
 
